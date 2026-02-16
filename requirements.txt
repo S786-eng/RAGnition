@@ -1,0 +1,6 @@
+faiss-cpu
+pypdf
+sentence-transformers
+transformers
+accelerate
+numpy
